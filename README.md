@@ -1,16 +1,93 @@
-# React + Vite
+# Skyrim Live Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time external live map companion for **Skyrim Special Edition / Anniversary Edition**.
 
-Currently, two official plugins are available:
+Track your character live on a second monitor with smooth movement, searchable POIs, destination guidance, distance calculation, ETA, breadcrumb trails and persistent favorites — all outside the game.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*(Add screenshots/GIFs here once captured)*
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+* **Real-Time Player Tracking** via direct memory reading
+* **Smooth Interpolated Movement** (100Hz updates)
+* **Standalone Desktop Application** (no browser, no terminal windows)
+* **Searchable Skyrim POIs**
+* **Click-to-Navigate Destination System**
+* **Distance + Speed + ETA Calculation**
+* **Automatic Arrival Detection**
+* **Breadcrumb Trail Navigation**
+* **Persistent Favorites / Last Destination**
+* **Automatic Skyrim Process Detection**
+* **Crash-Resilient Triple Reconnection System**
+
+---
+
+## How It Works
+
+Skyrim Live Tracker uses a hybrid desktop architecture:
+
+* **Python + pymem** → reads Skyrim player coordinates directly from RAM
+* **Electron + Node.js** → runs an internal websocket relay and desktop shell
+* **React + Leaflet** → renders the live interactive 16K Skyrim world map
+
+Everything is packaged into a standalone Windows installer.
+
+No Python, Node.js or browser setup required for end users.
+
+---
+
+## Installation
+
+1. Download the latest installer from the **Releases** section.
+2. Install Skyrim Live Tracker.
+3. Launch Skyrim.
+4. Open Skyrim Live Tracker.
+5. Enjoy real-time external navigation on your second monitor.
+
+---
+
+## Current Supported Version
+
+* Skyrim SE / AE **1.6.1170**
+
+---
+
+## Planned Improvements
+
+* Additional worldspaces (Solstheim / city maps)
+* Quest target integration
+* Interior support
+* Multi-version offset detection
+* Enhanced minimap mode
+
+---
+
+## Technical Notes
+
+* Uses direct memory reading (`pymem`) for ultra-low latency updates.
+* Some antivirus software may flag the tracker executable as a false positive due to memory access behavior.
+* Administrator privileges may be required on some systems.
+
+---
+
+## Screenshots
+
+*(Insert screenshots here)*
+
+---
+
+## License
+
+MIT License
+
+---
+
+## Author
+
+Created by **S1lveric** because opening the in-game map every five minutes was annoying.
