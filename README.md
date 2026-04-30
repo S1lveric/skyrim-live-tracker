@@ -2,43 +2,73 @@
 
 A real-time external live map companion for **Skyrim Special Edition / Anniversary Edition**.
 
-Track your character live on a second monitor with smooth movement, searchable POIs, destination guidance, distance calculation, ETA, breadcrumb trails and persistent favorites — all outside the game.
+Skyrim Live Tracker lets you track your character on a second monitor in real time, navigate to searchable world locations, estimate travel distance and ETA, and follow your own breadcrumb trail — all without constantly reopening Skyrim's in-game map.
 
 ---
 
-## Preview
-
-*(Add screenshots/GIFs here once captured)*
+![Main Preview](screenshots/main_map.png)
 
 ---
 
 ## Features
 
-* **Real-Time Player Tracking** via direct memory reading
-* **Smooth Interpolated Movement** (100Hz updates)
-* **Standalone Desktop Application** (no browser, no terminal windows)
-* **Searchable Skyrim POIs**
-* **Click-to-Navigate Destination System**
-* **Distance + Speed + ETA Calculation**
-* **Automatic Arrival Detection**
-* **Breadcrumb Trail Navigation**
-* **Persistent Favorites / Last Destination**
-* **Automatic Skyrim Process Detection**
-* **Crash-Resilient Triple Reconnection System**
+### Real-Time External Tracking
+
+* Direct RAM reading through `pymem`
+* 100Hz coordinate updates
+* Smooth interpolated player movement
+* Automatic Skyrim process detection
+
+### Smart Navigation
+
+* Searchable Skyrim world POIs
+* Click-to-select destination markers
+* Automatic camera fly-to on selected destination
+* Live distance, player speed and ETA
+* Real heading/orientation support
+* Automatic arrival detection
+
+### Route Awareness
+
+* Persistent breadcrumb trail
+* Last destination memory
+* Favorite locations system
+
+### Standalone Desktop Experience
+
+* One-click executable installer
+* No browser tabs
+* No terminal windows
+* Internal Electron websocket relay
+* Automatic process cleanup on close
+
+### Resilient Architecture
+
+* Triple reconnection system
+* Tracker auto-recovers if Skyrim closes
+* Frontend reconnects automatically if websocket resets
 
 ---
 
 ## How It Works
 
-Skyrim Live Tracker uses a hybrid desktop architecture:
+Skyrim Live Tracker is built on a hybrid desktop architecture:
 
-* **Python + pymem** → reads Skyrim player coordinates directly from RAM
-* **Electron + Node.js** → runs an internal websocket relay and desktop shell
-* **React + Leaflet** → renders the live interactive 16K Skyrim world map
+* **Python + pymem** → reads live player coordinates directly from Skyrim memory
+* **Electron + Node.js** → runs the desktop shell and internal communication relay
+* **React + Leaflet** → renders the interactive 16K Skyrim world map
 
-Everything is packaged into a standalone Windows installer.
+All components are bundled into a standalone Windows installer.
 
-No Python, Node.js or browser setup required for end users.
+No Python, Node.js, terminals or browser setup required.
+
+---
+
+## Preview Gallery
+
+![Search Destination](screenshots/search_destination.png)
+
+![Breadcrumb Navigation](screenshots/breadcrumb.png)
 
 ---
 
@@ -46,48 +76,42 @@ No Python, Node.js or browser setup required for end users.
 
 1. Download the latest installer from the **Releases** section.
 2. Install Skyrim Live Tracker.
-3. Launch Skyrim.
+3. Launch Skyrim Special Edition / Anniversary Edition.
 4. Open Skyrim Live Tracker.
-5. Enjoy real-time external navigation on your second monitor.
+5. The app will automatically detect the game and begin tracking.
 
 ---
 
-## Current Supported Version
+## Supported Game Version
 
 * Skyrim SE / AE **1.6.1170**
 
 ---
 
-## Planned Improvements
-
-* Additional worldspaces (Solstheim / city maps)
-* Quest target integration
-* Interior support
-* Multi-version offset detection
-* Enhanced minimap mode
-
----
-
 ## Technical Notes
 
-* Uses direct memory reading (`pymem`) for ultra-low latency updates.
-* Some antivirus software may flag the tracker executable as a false positive due to memory access behavior.
-* Administrator privileges may be required on some systems.
+* Uses direct memory access for ultra-low-latency tracking.
+* Some antivirus software may flag the tracker executable as a false positive due to memory reading behavior.
+* Administrator privileges may be required on some Windows systems.
 
 ---
 
-## Screenshots
+## Planned Future Improvements
 
-*(Insert screenshots here)*
+* Solstheim support
+* Additional city worldspaces
+* Interior map support
+* Quest objective integration
+* Multi-version offset compatibility
 
 ---
 
-## License
+## Release Download
 
-MIT License
+Download the latest standalone installer from the **Releases** page.
 
 ---
 
 ## Author
 
-Created by **S1lveric** because opening the in-game map every five minutes was annoying.
+Created by **S1lveric** because getting lost in Skyrim and reopening the in-game map constantly was annoying.
