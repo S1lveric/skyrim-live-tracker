@@ -14,7 +14,8 @@ function createWindow() {
         icon: path.join(__dirname, '../public/favicon.svg'),
         webPreferences: {
             nodeIntegration: false,
-            contextIsolation: true
+            contextIsolation: true,
+            webSecurity: false // Vital para cargar imágenes 16k locales en el instalador
         }
     });
 

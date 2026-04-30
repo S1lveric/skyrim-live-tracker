@@ -12,8 +12,8 @@ export const mapConfig = {
     maxLng: -0.7417
   },
 
-  // Map image URL (local file stitched from DDS)
-  imageUrl: new URL('../../skyrim_map.jpg', import.meta.url).href
+  // Map image URL (local file in public folder)
+  imageUrl: 'skyrim_map.jpg'
 };
 
 // MapGenie uses "groups" -> "categories". We flatten this for our Sidebar.

@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+build/
+dist_electron/
+release/
+out/
+*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+
+# Executables / installers
+*.exe
+*.msi
+*.zip
+*.rar
+*.7z
+
+# IDE / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary
+*.tmp
+*.bak
